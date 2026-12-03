@@ -410,7 +410,7 @@
     <dependency>
       <groupId>de.gematik.demis</groupId>
       <artifactId>service-base</artifactId>
-      <version>3.2.0</version>
+      <version>3.2.1</version>
       <licenses>
         <license>
           <name>EUPL-1.2</name>
@@ -422,7 +422,7 @@
     <dependency>
       <groupId>de.gematik.demis</groupId>
       <artifactId>spring-parent</artifactId>
-      <version>4.1.18</version>
+      <version>4.1.20</version>
       <licenses>
         <license>
           <name>EUPL-1.2</name>

@@ -1,7 +1,7 @@
 <img align="right" alt="gematik" width="250" height="47" src="media/Gematik_Logo_Flag.png"/> <br/>    
 
 # Release Notes CES-Service
-## Release 2.0.0
+## Release 2.0.1
 - updated minor/patch versions of dependencies
 - multiplatform support added
 
